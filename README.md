@@ -531,7 +531,9 @@ Auto-Categorized, then sorted by ⭐s.
 ### Dart
 🌐 **[tanafaso](https://github.com/tanafaso/tanafaso)** ⭐ 38 – Tanafaso is a platform for mental health support in the Arabic language  👍 Offers mental health support in Arabic, Provides a safe space for users to seek help
 
-🌐 **[tawakkul](https://github.com/SAFI174/tawakkul)** ⭐ 15 – GitHub repository for tawakkul  👍 Open-source project, Code collaboration ### HTML
+🌐 **[tawakkul](https://github.com/SAFI174/tawakkul)** ⭐ 15 – GitHub repository for tawakkul  👍 Open-source project, Code collaboration
+
+### HTML
 🖥️ **[altaqwaa-desktop](https://github.com/rn0x/altaqwaa-desktop)** ⭐ 235 – Altaqwaa Desktop is an open-source desktop application for managing and organizing Islamic lectures and sermons.  👍 Provides a user-friendly interface for organizing Islamic lectures and sermons, Can be used offline to access stored content without internet connectivity
 
 🌐 **[MuslimMateWebsite](https://github.com/fekracomputers/MuslimMateWebsite)** ⭐ 16 – MuslimMateWebsite is a website for Islamic resources and information.  👍 Offers a wide range of Islamic resources and information, User-friendly interface for easy navigation
