@@ -5,7 +5,7 @@ Auto-Categorized, then sorted by ⭐s.
 ## Table of Contents
 - [Quranic Text and Reading (170)](#quranic-text-and-reading)
 - [Prayer Times Calculation and Display (44)](#prayer-times-calculation-and-display)
-- [Islamic Resources and Community (26)](#islamic-resources-and-community)
+- [Islamic Resources and Community (27)](#islamic-resources-and-community)
 - [Hadith Collection and Study (15)](#hadith-collection-and-study)
 - [Islamic Events and Reminders (11)](#islamic-events-and-reminders)
 - [Hadith Search and API (8)](#hadith-search-and-api)
@@ -487,7 +487,7 @@ Auto-Categorized, then sorted by ⭐s.
 🛠️ **[Adhan-csharp](https://github.com/davidpet86/Adhan-csharp)** ⭐ 17 – Adhan is a C# library for calculating Islamic prayer times  👍 Provides accurate Islamic prayer times calculation, Supports various calculation methods
 
 <a name='islamic-resources-and-community'></a>
-## Islamic Resources and Community (26 projects)
+## Islamic Resources and Community (27 projects)
 ### Unknown
 🌐 **[Awesome-Muslims](https://github.com/choubari/Awesome-Muslims)** ⭐ 432 – A curated list of projects and resources for Muslim developers  👍 Curated list of projects and resources for Muslim developers, 👍 Diversity and inclusivity in tech community
 
@@ -526,8 +526,12 @@ Auto-Categorized, then sorted by ⭐s.
 
 🖥️ **[AyahBot-Discord](https://github.com/AyahBot-Dev/AyahBot-Discord)** ⭐ 10 – AyahBot-Discord is a Discord bot for managing Islamic content and providing Islamic resources.  👍 Customizable commands for Islamic content, Active development and support
 
+🌐 **[islam-museum](https://github.com/amado2k5/islam-museum)** ⭐ 6 – Open Islamic Education (university.islam.museum): a free, self-paced, non-degree Islamic studies programme, open source with the islam.museum digital museum, published in seven languages  👍 Free and open source, No enrolment or fees
+
 ### Dart
-🌐 **[tanafaso](https://github.com/tanafaso/tanafaso)** ⭐ 38 – Tanafaso is a platform for mental health support in the Arabic language  👍 Offers mental health support in Arabic, Provides a safe space for users to seek help
+🌐 **[tanafaso](https://github.com/tanafaso/tanafaso)** ⭐ 38 – Tanafaso is a platform for mental health support in the Arabic language  👍 Offers mental health support in Arabic, 
+
+Provides a safe space for users to seek help
 
 🌐 **[tawakkul](https://github.com/SAFI174/tawakkul)** ⭐ 15 – GitHub repository for tawakkul  👍 Open-source project, Code collaboration
 
