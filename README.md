@@ -468,6 +468,8 @@ Auto-Categorized, then sorted by ⭐s.
 
 🛠️ **[adhanpy](https://github.com/alphahm/adhanpy)** ⭐ 29 – Prayer times library for Python  👍 Calculation of prayer times based on location and calculation method
 
+🛠️ **[mihrab-prayer](https://github.com/mihrabhub/mihrab-prayer)** – Offline, zero-dependency Rust prayer-time engine (Python, WASM, Kotlin, Swift, C/Dart) calibrated to official calendars in 23 countries  👍 474/474 golden verified cases, 30× multi-core batching & 1-line adhan drop-in
+
 ### C++
 🌐 **[Tahajjud-Calculator](https://github.com/AlkaffAhamed/Tahajjud-Calculator)** ⭐ 17 – A Tahajjud prayer time calculator  👍 Calculates Tahajjud prayer time, Provides notifications for prayer time reminders
 
